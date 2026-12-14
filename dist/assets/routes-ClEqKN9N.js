@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/PdfPrep-KqA_dJNS.js","assets/index-D7CLKMOU.js"])))=>i.map(i=>d[i]);
-import{i as e,n as t,o as n,r,t as i}from"./index-D7CLKMOU.js";var a=n(e()),o=r(),s=(0,a.lazy)(()=>i(()=>import(`./PdfPrep-KqA_dJNS.js`),__vite__mapDeps([0,1])));function c(){return(0,o.jsx)(t,{fallback:(0,o.jsx)(`div`,{className:`h-screen bg-background`}),children:(0,o.jsx)(a.Suspense,{fallback:(0,o.jsx)(`div`,{className:`h-screen bg-background`}),children:(0,o.jsx)(s,{})})})}export{c as component};
